@@ -1,4 +1,3 @@
-## Installation Instruction
 
 ShowerLLH is currently used in conjunction with V04-08-00 of the icerec software. We are working on modifying ShowerLLH to be compatible with the most up-to-date version of icerec. For a general overview of how to install IceCube offline software, see the  [getting started guide](http://software.icecube.wisc.edu/offline_trunk/metaproject/quickstart.html). Assuming you have icerec installed, you must first add the ShowerLLH project to your icerec <code>src</code> directory. This can be done via git or subversion. 
 
