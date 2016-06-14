@@ -30,10 +30,18 @@ make ShowerLLH
 
 ## ShowerLLH scripts 
 
-The scripts associated with ShowerLLH (used to build LLH tables, run on simulation/data, etc.) can be obtained via: 
+The scripts associated with ShowerLLH (used to build LLH tables, run the ShowerLLH grid search on simulation/data, etc.) can be obtained via: 
 
 ```bash
 git clone https://github.com/jrbourbeau/ShowerLLH_scripts.git
 ```
+
+The final step is to add the <code>ShowerLLH_scripts</code> directory to your <code>PYTHONPATH</code>. For example, you'll need something like 
+
+```bash
+export PYTHONPATH="/path/to/ShowerLLH_scripts:$PYTHONPATH"
+```
+
+in your .bash_profile, .zlogin, etc.
 
 Go forth and use ShowerLLH!
